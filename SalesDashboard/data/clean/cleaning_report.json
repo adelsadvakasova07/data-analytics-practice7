@@ -1,0 +1,18 @@
+{
+    "input": 101000,
+    "clean": 95000,
+    "duplicates": 947,
+    "quarantine": 5053,
+    "reasons": {
+        "missing_sale_id": 0,
+        "invalid_order_id": 0,
+        "invalid_customer_id": 0,
+        "missing_product_id": 0,
+        "unknown_product_id": 1010,
+        "invalid_date": 1010,
+        "invalid_quantity": 1011,
+        "invalid_price": 1010,
+        "invalid_status": 1012
+    },
+    "rejected_percent": 5.94
+}
